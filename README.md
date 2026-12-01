@@ -140,54 +140,186 @@ finmanager/
 │   │   └── page.tsx
 │   ├── auth/
 │   │   ├── confirm/
+│   │   │   └── page.tsx
 │   │   ├── create-profile/
+│   │   │   └── page.tsx
 │   │   ├── error/
+│   │   │   └── page.tsx
 │   │   ├── forgot-password/
+│   │   │   └── page.tsx
 │   │   ├── login/
+│   │   │   └── page.tsx
 │   │   ├── sign-up/
+│   │   │   └── page.tsx
 │   │   ├── sign-up-success/
+│   │   │   └── page.tsx
 │   │   └── update-password/
+│   │       └── page.tsx
 │   ├── categories/
 │   │   └── page.tsx
 │   ├── dashboard/
 │   │   └── page.tsx
 │   ├── transactions/
 │   │   └── page.tsx
+│   ├── favicon.ico
 │   ├── globals.css
 │   ├── layout.tsx
 │   └── page.tsx
 ├── features/
-│   ├── accounts/             # Account cards, tables, metrics, and forms
-│   ├── auth/                 # Authentication and profile forms
-│   ├── categories/           # Category cards, forms, and management
-│   ├── dashboard/            # Dashboard metrics, charts, and recent activity
-│   ├── home/                 # Landing page sections
-│   └── transactions/         # Transaction list, forms, metrics, and modals
+│   ├── accounts/
+│   │   ├── AccountCard/
+│   │   │   ├── AccountCard.tsx
+│   │   │   ├── AccountCard.types.ts
+│   │   │   ├── AccountInformation.tsx
+│   │   │   ├── BalanceDisplay.tsx
+│   │   │   ├── InstitutionTag.tsx
+│   │   │   └── index.ts
+│   │   ├── AccountForm.tsx
+│   │   ├── AccountModal.tsx
+│   │   ├── AccountRow.tsx
+│   │   ├── AccountsCardDisplay.tsx
+│   │   ├── AccountsContent.tsx
+│   │   ├── AccountsHeader.tsx
+│   │   ├── AccountsMetrics.tsx
+│   │   ├── AccountsTable.tsx
+│   │   └── mock.data.ts
+│   ├── auth/
+│   │   ├── CreateProfile.tsx
+│   │   ├── ForgotPasswordForm.tsx
+│   │   ├── LoginForm.tsx
+│   │   ├── SignUpForm.tsx
+│   │   └── UpdatePasswordForm.tsx
+│   ├── categories/
+│   │   ├── CategoryCard/
+│   │   │   ├── CategoryCardContent.tsx
+│   │   │   ├── CategoryCardHeader.tsx
+│   │   │   ├── CategoryProgressCard.tsx
+│   │   │   └── ErrorChip.tsx
+│   │   ├── CategoriesContent.tsx
+│   │   ├── CategoryChip.tsx
+│   │   ├── CategoryForm.tsx
+│   │   ├── CategoryHeader.tsx
+│   │   ├── CategoryModal.tsx
+│   │   └── mock.data.tsx
+│   ├── dashboard/
+│   │   ├── Content.tsx
+│   │   ├── DashboardTransactions.tsx
+│   │   ├── Graphs.tsx
+│   │   ├── GraphsChartCard.tsx
+│   │   ├── GraphsLineGraph.tsx
+│   │   ├── GraphsPieGraph.tsx
+│   │   ├── Header.tsx
+│   │   ├── MetricCard.tsx
+│   │   ├── Metrics.tsx
+│   │   └── mock.data.tsx
+│   ├── home/
+│   │   ├── stack/
+│   │   │   ├── Stack.tsx
+│   │   │   └── StackCard.tsx
+│   │   ├── constants/
+│   │   │   └── constants.ts
+│   │   ├── Architecture.tsx
+│   │   ├── Capacities.tsx
+│   │   ├── HeroCard.tsx
+│   │   ├── Objective.tsx
+│   │   └── Screenshot.tsx
+│   └── transactions/
+│       ├── TransactionForm.tsx
+│       ├── TransactionListManager.tsx
+│       ├── TransactionModal.tsx
+│       ├── TransactionRow.tsx
+│       ├── TransactionsContent.tsx
+│       ├── TransactionsHeader.tsx
+│       ├── TransactionsMetrics.tsx
+│       └── mock.data.ts
 ├── providers/
 │   ├── AppProvider.tsx
 │   ├── AppThemeProvider.tsx
 │   └── QueryProvider.tsx
+├── public/
+│   ├── [static images and SVG assets]
+│   └── ...
 ├── shared/
 │   ├── components/
 │   │   ├── Layout/
+│   │   │   ├── Menu/
+│   │   │   │   ├── LogoBtn.tsx
+│   │   │   │   ├── Menu.tsx
+│   │   │   │   ├── MenuContent.tsx
+│   │   │   │   ├── MenuProfileButton.tsx
+│   │   │   │   └── ResponsiveMenu.tsx
+│   │   │   ├── Searchbar/
+│   │   │   │   ├── AppNavBar.tsx
+│   │   │   │   ├── NavBreadcrumbs.tsx
+│   │   │   │   ├── NavSearchBar.tsx
+│   │   │   │   └── NotificationsButton.tsx
+│   │   │   ├── Footer.tsx
+│   │   │   ├── LayoutContainer.tsx
+│   │   │   ├── PageBackground.tsx
+│   │   │   └── PageContainer.tsx
 │   │   └── UI/
+│   │       ├── buttons/
+│   │       │   ├── CreateButton.tsx
+│   │       │   ├── FilterButton.tsx
+│   │       │   └── ThemeToggleButton.tsx
+│   │       ├── modals/
+│   │       │   ├── ConfirmDeleteModal.tsx
+│   │       │   ├── EntityFormModal.tsx
+│   │       │   ├── FormModal.tsx
+│   │       │   └── GenericDeleteModal.tsx
+│   │       ├── pickers/
+│   │       │   ├── ColorPicker.tsx
+│   │       │   └── IconPicker.tsx
+│   │       ├── FinIcons.data.tsx
+│   │       ├── FinIcons.tsx
+│   │       └── OptionsMenu.tsx
 │   ├── constants/
+│   │   └── forms.constants.ts
 │   ├── hooks/
+│   │   ├── useAccountForm.ts
+│   │   ├── useAccounts.ts
+│   │   ├── useCategories.ts
+│   │   ├── useCategoryForm.ts
+│   │   ├── useDashboard.ts
+│   │   ├── useSearchShortcut.ts
+│   │   ├── useTransactionForm.ts
+│   │   ├── useTransactions.ts
+│   │   └── useUser.ts
 │   ├── lib/
 │   │   ├── mock/
-│   │   ├── schemas/
+│   │   │   └── transactions.mock.csv
 │   │   ├── supabase/
-│   │   │   ├── proxy.ts
-│   │   │   └── types/
+│   │   │   ├── types/
+│   │   │   │   ├── database.helpers.ts
+│   │   │   │   ├── supabase.ts
+│   │   │   │   └── types.ts
+│   │   │   ├── client.tsx
+│   │   │   └── proxy.ts
+│   │   ├── mui.theme.ts
 │   │   ├── toaster.tsx
 │   │   ├── tsquery.ts
 │   │   └── utils.ts
+│   ├── schemas/
+│   │   ├── accounts.schema.ts
+│   │   ├── categories.schema.ts
+│   │   └── transactions.schema.ts
 │   ├── services/
+│   │   ├── accountsService.ts
+│   │   ├── categoriesService.ts
+│   │   ├── dashboardService.ts
+│   │   ├── transationsService.ts
+│   │   └── userService.ts
 │   └── utils/
-├── proxy.ts
+│       └── utils.ts
+├── .husky/
+│   └── pre-commit
+├── eslint.config.js
+├── eslint.config.mjs
 ├── next.config.ts
 ├── package.json
-├── pnpm-lock.yaml
+├── pnpm-workspace.yaml
+├── postcss.config.mjs
+├── proxy.ts
 └── tsconfig.json
 \`\`\`
 

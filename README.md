@@ -133,7 +133,7 @@ The repository also includes \`lint:fix\` and \`format\` scripts. Husky and lint
 
 ## Project Structure
 
-\`\`\`text
+```text
 finmanager/
 ├── app/
 │   ├── accounts/
@@ -321,7 +321,7 @@ finmanager/
 ├── postcss.config.mjs
 ├── proxy.ts
 └── tsconfig.json
-\`\`\`
+```
 
 ## Current Scope and Limitations
 
